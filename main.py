@@ -21,7 +21,7 @@ st.write("Enter a tweet to predict its sentiment: Negative, Neutral, or Positive
 def load_resources():
     model = load_model("model.h5")
 
-    with open("Tokenizer.pkl", "rb") as file:
+    with open("tokenizer.pkl", "rb") as file:
         tokenizer = pickle.load(file)
 
     return model, tokenizer
